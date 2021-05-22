@@ -1,1 +1,0 @@
-Design a automatic pain reveling spray dispensing machine which runs on battery, is light weight and user-friendly. It should be clean and hygienic c and should be portable and user-friendly.
